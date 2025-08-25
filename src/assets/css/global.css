@@ -1,1 +1,7 @@
+@import "@flaticon/flaticon-uicons/css/all/all";
 @import "./tailwind.css";
+@import "./transitions.css";
+
+body {
+  @apply bg-[#e6e6e6];
+}

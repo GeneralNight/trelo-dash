@@ -4,7 +4,12 @@ export default defineNuxtConfig({
   devtools: { enabled: true },
   srcDir: "src/",
   css: ["~/assets/css/global.css"],
-  modules: ["@nuxtjs/tailwindcss", "@nuxtjs/i18n", "@pinia/nuxt"],
+  modules: [
+    "@nuxtjs/tailwindcss",
+    "@nuxtjs/i18n",
+    "@pinia/nuxt",
+    "@vueuse/nuxt",
+  ],
   i18n: {
     locales: [
       {
@@ -24,5 +29,14 @@ export default defineNuxtConfig({
     detectBrowserLanguage: false,
     vueI18n: "./i18n.config.ts",
     strategy: "no_prefix",
+  },
+  devServer: {
+    port: 5200,
+  },
+  app: {
+    head: {
+      title: "4Play | Trello Analyzer",
+      link: [{ rel: "icon", type: "image/x-icon", href: "/favicon.png" }],
+    },
   },
 });
